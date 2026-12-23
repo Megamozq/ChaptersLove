@@ -1,0 +1,7 @@
+node_modules
+*.zip
+_to_delete
+ChaptersLove.html
+dist
+dist-single
+__pycache__
